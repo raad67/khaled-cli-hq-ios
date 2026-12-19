@@ -1,0 +1,109 @@
+Timing, frame selection, dimensions and rates passed
+one.mov input / output / fps / variable 51 60 60 1
+minute.mp4 input / output / fps / variable 1800 1800 30 0
+
+640x360  30 fps  audio=True  vfr=False
+  ✓ الفريمات: 30 = عدد فريمات المصدر
+  ✓ المدة: 1.00 ث = المصدر
+  ✓ الصوت موجود
+  ✓ الباتش: 30 فريم حقيقي سليم + 270 وهمي
+  ✓ الصورة: أسوأ فريم 54.6 dB (كل الفريمات مطابقة للمصدر)
+  SHA256 24844631dd73cc9e097a84be342a4573f65f5b6a8108387751fc000e508a1f11
+  Cancellation, no overwrite, corruption, truncation, co64, two mdat, pasp removal passed
+
+360x640  24 fps  audio=False  vfr=False
+  ✓ الفريمات: 24 = عدد فريمات المصدر
+  ✓ المدة: 1.00 ث = المصدر
+  ✓ الباتش: 24 فريم حقيقي سليم + 216 وهمي
+  ✓ الصورة: أسوأ فريم 52.0 dB (كل الفريمات مطابقة للمصدر)
+  SHA256 c5d88f3e882a671fe8d797cf086e5fc6f6944ad3d228dd3e5b1bb60823966725
+
+640x360  60000/1001 fps  audio=True  vfr=False
+  ✓ الفريمات: 60 = عدد فريمات المصدر
+  ✓ المدة: 1.00 ث = المصدر
+  ✓ الصوت موجود
+  ✓ الباتش: 60 فريم حقيقي سليم + 540 وهمي
+  ✓ الصورة: أسوأ فريم 52.8 dB (كل الفريمات مطابقة للمصدر)
+  SHA256 d035109fb166b2fd1b74a34d73e5dc286723183be55837d68f780d89e631d9d2
+
+320x240  120 fps  audio=False  vfr=False
+  ✓ الفريمات: 120 = عدد فريمات المصدر
+  ✓ المدة: 1.00 ث = المصدر
+  ✓ الباتش: 120 فريم حقيقي سليم + 1080 وهمي
+  ✓ الصورة: أسوأ فريم 42.7 dB (كل الفريمات مطابقة للمصدر)
+  SHA256 f425762c8374ccf22586a984e8a674959b54ab1290ab62a5d94a304e918070d9
+
+320x240  240 fps  audio=True  vfr=False
+  ✓ الفريمات: 120 (تحويل من 240 إلى 120: انحذف 120 فريم)
+  ✓ المدة: 1.00 ث = المصدر
+  ✓ الصوت موجود
+  ✓ الباتش: 120 فريم حقيقي سليم + 1080 وهمي
+  ✓ الصورة: أسوأ فريم 42.7 dB (كل الفريمات مطابقة للمصدر)
+  SHA256 5366c809015e434e86d7848834347b7e18b6fb8c36a1438a272715a8759f009b
+
+640x360  30 fps  audio=True  vfr=True
+  ✓ الفريمات: 30 (المصدر متغيّر الفريمات: أضيف 6 فريم بالتكرار)
+  ✓ المدة: 1.00 ث = المصدر
+  ✓ الصوت موجود
+  ✓ الباتش: 30 فريم حقيقي سليم + 270 وهمي
+  - مقارنة الصورة فريم بفريم: تخطيت (الفريمات اتحولت)
+  SHA256 e49e161a1b0c8869cad97391d9f712e049fbb53d59196c994efb61788a252554
+
+1920x1080  60 fps  audio=True  vfr=False
+  ✓ الفريمات: 60 = عدد فريمات المصدر
+  ✓ المدة: 1.00 ث = المصدر
+  ✓ الصوت موجود
+  ✓ الباتش: 60 فريم حقيقي سليم + 540 وهمي
+  ✓ الصورة: أسوأ فريم 60.1 dB (كل الفريمات مطابقة للمصدر)
+  SHA256 4173d31a5eecadfa50c9ff842e3faf664426f4c35711c19f9b4ed6255f0887f0
+
+3840x2160  30 fps  audio=False  vfr=False
+  ✓ الفريمات: 12 = عدد فريمات المصدر
+  ✓ المدة: 0.40 ث = المصدر
+  ✓ الباتش: 12 فريم حقيقي سليم + 108 وهمي
+  ✓ الصورة: أسوأ فريم 63.8 dB (كل الفريمات مطابقة للمصدر)
+  SHA256 74e0a577d861b6f1507dfc8bad14a5255c63e30b49e98245f78291ab1d88d5ce
+
+1440x2560  60 fps  audio=False  vfr=False
+  ✓ الفريمات: 24 = عدد فريمات المصدر
+  ✓ المدة: 0.40 ث = المصدر
+  ✓ الباتش: 24 فريم حقيقي سليم + 216 وهمي
+  ✓ الصورة: أسوأ فريم 59.3 dB (كل الفريمات مطابقة للمصدر)
+  SHA256 7040ad654ba4207d4e97397a19e4fafb3bca5a7eada42da74d1970f7f372b994
+
+3840x2160  120 fps  audio=True  vfr=False
+  ✓ الفريمات: 18 = عدد فريمات المصدر
+  ✓ المدة: 0.15 ث = المصدر
+  ✓ الصوت موجود
+  ✓ الباتش: 18 فريم حقيقي سليم + 162 وهمي
+  ✓ الصورة: أسوأ فريم 62.1 dB (كل الفريمات مطابقة للمصدر)
+  SHA256 b2a5714147cc3e12ce59b7ef83b11d5840513a06a7ce23107c6362b25c397698
+
+one.mov  60 fps  audio=True  vfr=True
+  ✓ الفريمات: 60 (المصدر متغيّر الفريمات: أضيف 9 فريم بالتكرار)
+  ✓ المدة: 1.00 ث = المصدر
+  ✓ الصوت موجود
+  ✓ الباتش: 60 فريم حقيقي سليم + 540 وهمي
+  - مقارنة الصورة فريم بفريم: تخطيت (الفريمات اتحولت)
+  SHA256 b158cdd4f0ac1b60bcf9b7a230bd06f4ea37deecda0d336460ff387bd653a948
+
+minute.mp4  30 fps  audio=False  vfr=False
+  ✓ الفريمات: 1800 = عدد فريمات المصدر
+  ✓ المدة: 60.00 ث = المصدر
+  ✓ الباتش: 1800 فريم حقيقي سليم + 16200 وهمي
+  ✓ الصورة: أسوأ فريم 49.4 dB (كل الفريمات مطابقة للمصدر)
+  SHA256 920d27cabb378734864ca9ec074c0c045b3919f2d2e818b695be9f566f513edb
+
+12 of 12 reference files match byte for byte
+
+Additional rotation case, run with FFmpeg 7.1.6 on Linux
+Source is Resources/Test.mov, H.264 plus AAC, 640x360, display rotation -90.
+Original script tiktok-hq.sh with --res 2160 and no notifications produced
+360x640, 2.00 s, 60 decoded frames, 600 declared samples, AAC present.
+Minimum PSNR from the original hq_check.py was 50.5 dB.
+Original result and Core/Container.cpp result after the same FFmpeg prep
+matched byte for byte. The original is included as Tests/Expected.mp4.
+SHA-256 11c4ea59c8c51c6732c4c85fe7ce591bc6f92e54dbb755e543c5a9cedb0a3f4b
+
+
+Linux CPU results only. Check GitHub Actions for Apple simulator runs.

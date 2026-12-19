@@ -1,0 +1,110 @@
+[
+  {
+    "size": "640x360",
+    "rate": "30",
+    "variable": false,
+    "audio": true,
+    "frames": 30,
+    "declared": 300,
+    "sha256": "24844631dd73cc9e097a84be342a4573f65f5b6a8108387751fc000e508a1f11"
+  },
+  {
+    "size": "360x640",
+    "rate": "24",
+    "variable": false,
+    "audio": false,
+    "frames": 24,
+    "declared": 240,
+    "sha256": "c5d88f3e882a671fe8d797cf086e5fc6f6944ad3d228dd3e5b1bb60823966725"
+  },
+  {
+    "size": "640x360",
+    "rate": "60000/1001",
+    "variable": false,
+    "audio": true,
+    "frames": 60,
+    "declared": 600,
+    "sha256": "d035109fb166b2fd1b74a34d73e5dc286723183be55837d68f780d89e631d9d2"
+  },
+  {
+    "size": "320x240",
+    "rate": "120",
+    "variable": false,
+    "audio": false,
+    "frames": 120,
+    "declared": 1200,
+    "sha256": "f425762c8374ccf22586a984e8a674959b54ab1290ab62a5d94a304e918070d9"
+  },
+  {
+    "size": "320x240",
+    "rate": "240",
+    "variable": false,
+    "audio": true,
+    "frames": 120,
+    "declared": 1200,
+    "sha256": "5366c809015e434e86d7848834347b7e18b6fb8c36a1438a272715a8759f009b"
+  },
+  {
+    "size": "640x360",
+    "rate": "30",
+    "variable": true,
+    "audio": true,
+    "frames": 30,
+    "declared": 300,
+    "sha256": "e49e161a1b0c8869cad97391d9f712e049fbb53d59196c994efb61788a252554"
+  },
+  {
+    "size": "1920x1080",
+    "rate": "60",
+    "variable": false,
+    "audio": true,
+    "frames": 60,
+    "declared": 600,
+    "sha256": "4173d31a5eecadfa50c9ff842e3faf664426f4c35711c19f9b4ed6255f0887f0"
+  },
+  {
+    "size": "3840x2160",
+    "rate": "30",
+    "variable": false,
+    "audio": false,
+    "frames": 12,
+    "declared": 120,
+    "sha256": "74e0a577d861b6f1507dfc8bad14a5255c63e30b49e98245f78291ab1d88d5ce"
+  },
+  {
+    "size": "1440x2560",
+    "rate": "60",
+    "variable": false,
+    "audio": false,
+    "frames": 24,
+    "declared": 240,
+    "sha256": "7040ad654ba4207d4e97397a19e4fafb3bca5a7eada42da74d1970f7f372b994"
+  },
+  {
+    "size": "3840x2160",
+    "rate": "120",
+    "variable": false,
+    "audio": true,
+    "frames": 18,
+    "declared": 180,
+    "sha256": "b2a5714147cc3e12ce59b7ef83b11d5840513a06a7ce23107c6362b25c397698"
+  },
+  {
+    "size": "one.mov",
+    "rate": "60",
+    "variable": true,
+    "audio": true,
+    "frames": 60,
+    "declared": 600,
+    "sha256": "b158cdd4f0ac1b60bcf9b7a230bd06f4ea37deecda0d336460ff387bd653a948"
+  },
+  {
+    "size": "minute.mp4",
+    "rate": "30",
+    "variable": false,
+    "audio": false,
+    "frames": 1800,
+    "declared": 18000,
+    "sha256": "920d27cabb378734864ca9ec074c0c045b3919f2d2e818b695be9f566f513edb"
+  }
+]

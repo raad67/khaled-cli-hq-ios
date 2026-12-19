@@ -1,0 +1,51 @@
+name: HQ mobile checks
+on:
+  workflow_dispatch:
+  push:
+    branches: [ios-hq]
+    paths: ['mobile/**', '.github/workflows/mobile.yml']
+permissions:
+  contents: read
+defaults:
+  run:
+    working-directory: mobile
+jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python3 Tests/verify.py
+  apple:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: xcodebuild -version && xcrun simctl list runtimes
+      - name: Build iOS arm64
+        run: bash build.sh device
+      - name: Build simulator
+        run: bash build.sh simulator
+      - name: Verify three exports on iPhone
+        run: bash Tests/simulator.sh iPhone
+      - name: Verify three exports on iPad
+        if: ${{ !cancelled() }}
+        run: bash Tests/simulator.sh iPad
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Simulator-reports
+          path: mobile/build/test/
+          if-no-files-found: warn
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: KhaledHQ-iOS
+          path: mobile/build/KhaledHQ-iOS.ipa
+          if-no-files-found: error
+          retention-days: 14
